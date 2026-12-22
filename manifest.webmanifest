@@ -1,0 +1,15 @@
+{
+  "id": "./VIP%20ANUGRHA.html",
+  "name": "VIP ANUGRHA — Weekly Payroll Sheet",
+  "short_name": "VIP ANUGRHA",
+  "description": "VIP ANUGRHA weekly payroll sheet",
+  "start_url": "./VIP%20ANUGRHA.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f8fafc",
+  "theme_color": "#0f172a",
+  "icons": [
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}
